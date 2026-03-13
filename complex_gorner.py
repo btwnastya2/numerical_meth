@@ -15,6 +15,7 @@ def complex_gorner(coeffs, complex_number):
     r = find_b_i(n-2)
     s = find_b_i(n-1) + p * find_b_i(n-2)
     return r * complex_number + s
+print('me')
 
 
 print(complex_gorner([2,-3,1,-5],complex(1,2)))
